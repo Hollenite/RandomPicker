@@ -1,21 +1,23 @@
 {
   "telegram_update_offset": 983482025,
   "today": {
-    "date": "2026-11-30",
-    "id": 107,
-    "difficulty": "medium",
-    "title": "Binary Tree Level Order Traversal II",
-    "bucket": "medium",
+    "date": "2026-12-01",
+    "id": 1502,
+    "difficulty": "easy",
+    "title": "Can Make Arithmetic Progression From Sequence",
+    "bucket": "easy",
     "offered_ids": [
-      107
+      1502
     ],
-    "message_id": 172,
-    "button_message_ids": [],
-    "status": "done",
-    "reminders_sent": 1,
-    "last_reminder_ts": "2026-11-30T10:05:30.889482+05:30",
+    "message_id": 178,
+    "button_message_ids": [
+      178
+    ],
+    "status": "pending",
+    "reminders_sent": 0,
+    "last_reminder_ts": null,
     "hint_level": 0,
     "solution_confirm_pending": false,
-    "prepared_ts": "2026-11-30T08:05:19.013898+05:30"
+    "prepared_ts": "2026-12-01T08:11:13.410304+05:30"
   }
 }
