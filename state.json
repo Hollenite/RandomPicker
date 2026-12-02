@@ -1,21 +1,23 @@
 {
   "telegram_update_offset": 983482026,
   "today": {
-    "date": "2026-12-01",
-    "id": 1502,
+    "date": "2026-12-02",
+    "id": 1486,
     "difficulty": "easy",
-    "title": "Can Make Arithmetic Progression From Sequence",
+    "title": "XOR Operation in an Array",
     "bucket": "easy",
     "offered_ids": [
-      1502
+      1486
     ],
-    "message_id": 178,
-    "button_message_ids": [],
-    "status": "done",
-    "reminders_sent": 1,
-    "last_reminder_ts": "2026-12-01T10:11:34.202224+05:30",
+    "message_id": 184,
+    "button_message_ids": [
+      184
+    ],
+    "status": "pending",
+    "reminders_sent": 0,
+    "last_reminder_ts": null,
     "hint_level": 0,
     "solution_confirm_pending": false,
-    "prepared_ts": "2026-12-01T08:11:13.410304+05:30"
+    "prepared_ts": "2026-12-02T08:11:13.356592+05:30"
   }
 }
