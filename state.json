@@ -1,21 +1,23 @@
 {
   "telegram_update_offset": 983482027,
   "today": {
-    "date": "2026-12-02",
-    "id": 1486,
+    "date": "2026-12-03",
+    "id": 3110,
     "difficulty": "easy",
-    "title": "XOR Operation in an Array",
+    "title": "Score of a String",
     "bucket": "easy",
     "offered_ids": [
-      1486
+      3110
     ],
-    "message_id": 184,
-    "button_message_ids": [],
-    "status": "done",
-    "reminders_sent": 1,
-    "last_reminder_ts": "2026-12-02T10:11:14.393667+05:30",
+    "message_id": 190,
+    "button_message_ids": [
+      190
+    ],
+    "status": "pending",
+    "reminders_sent": 0,
+    "last_reminder_ts": null,
     "hint_level": 0,
     "solution_confirm_pending": false,
-    "prepared_ts": "2026-12-02T08:11:13.356592+05:30"
+    "prepared_ts": "2026-12-03T08:12:58.370550+05:30"
   }
 }
