@@ -11,11 +11,12 @@
     ],
     "message_id": 190,
     "button_message_ids": [
-      190
+      190,
+      191
     ],
     "status": "pending",
-    "reminders_sent": 0,
-    "last_reminder_ts": null,
+    "reminders_sent": 1,
+    "last_reminder_ts": "2026-12-03T10:13:17.192029+05:30",
     "hint_level": 0,
     "solution_confirm_pending": false,
     "prepared_ts": "2026-12-03T08:12:58.370550+05:30"
