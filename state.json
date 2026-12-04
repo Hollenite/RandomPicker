@@ -1,18 +1,18 @@
 {
-  "telegram_update_offset": 983482028,
+  "telegram_update_offset": 983482029,
   "today": {
     "date": "2026-12-04",
-    "id": 2880,
+    "id": 1859,
     "difficulty": "easy",
-    "title": "Select Data",
+    "title": "Sorting the Sentence",
     "bucket": "easy",
     "offered_ids": [
-      2880
+      2880,
+      1859
     ],
     "message_id": 196,
     "button_message_ids": [
-      196,
-      197
+      196
     ],
     "status": "pending",
     "reminders_sent": 1,
