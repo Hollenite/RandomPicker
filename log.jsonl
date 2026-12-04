@@ -105,3 +105,4 @@
 {"ts": "2026-12-04T10:04:59.856910+05:30", "event": "reminder_sent", "id": 2880, "difficulty": "easy", "bucket": "easy", "source": "poll", "reminder": 1}
 {"ts": "2026-12-04T10:56:57.892162+05:30", "event": "rerolled", "id": 1859, "difficulty": "easy", "bucket": "easy", "source": "telegram_reroll"}
 {"ts": "2026-12-04T14:04:40.102976+05:30", "event": "reminder_sent", "id": 1859, "difficulty": "easy", "bucket": "easy", "source": "poll", "reminder": 2}
+{"ts": "2026-12-04T16:05:05.187049+05:30", "event": "reminder_sent", "id": 1859, "difficulty": "easy", "bucket": "easy", "source": "poll", "reminder": 3}
