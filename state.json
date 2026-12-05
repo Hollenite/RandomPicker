@@ -1,26 +1,23 @@
 {
   "telegram_update_offset": 983482029,
   "today": {
-    "date": "2026-12-04",
-    "id": 1859,
-    "difficulty": "easy",
-    "title": "Sorting the Sentence",
-    "bucket": "easy",
+    "date": "2026-12-05",
+    "id": 3760,
+    "difficulty": "medium",
+    "title": "Maximum Substrings With Distinct Start",
+    "bucket": "medium",
     "offered_ids": [
-      2880,
-      1859
+      3760
     ],
-    "message_id": 196,
+    "message_id": 205,
     "button_message_ids": [
-      196,
-      201,
-      202
+      205
     ],
     "status": "pending",
-    "reminders_sent": 3,
-    "last_reminder_ts": "2026-12-04T16:05:05.187049+05:30",
+    "reminders_sent": 0,
+    "last_reminder_ts": null,
     "hint_level": 0,
     "solution_confirm_pending": false,
-    "prepared_ts": "2026-12-04T08:04:46.750637+05:30"
+    "prepared_ts": "2026-12-05T08:02:16.807235+05:30"
   }
 }
