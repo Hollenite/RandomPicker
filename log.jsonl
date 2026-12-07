@@ -116,3 +116,5 @@
 {"ts": "2026-12-06T10:03:01.053862+05:30", "event": "reminder_sent", "id": 2485, "difficulty": "easy", "bucket": "easy", "source": "poll", "reminder": 1}
 {"ts": "2026-12-06T14:03:29.129334+05:30", "event": "reminder_sent", "id": 2485, "difficulty": "easy", "bucket": "easy", "source": "poll", "reminder": 2}
 {"ts": "2026-12-06T16:03:30.935893+05:30", "event": "reminder_sent", "id": 2485, "difficulty": "easy", "bucket": "easy", "source": "poll", "reminder": 3}
+{"ts": "2026-12-07T08:04:31.404907+05:30", "event": "missed", "id": 2485, "difficulty": "easy", "bucket": "easy", "source": "poll"}
+{"ts": "2026-12-07T08:04:31.404907+05:30", "event": "picked", "id": 485, "difficulty": "easy", "bucket": "easy", "source": "poll"}

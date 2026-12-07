@@ -1,26 +1,23 @@
 {
-  "telegram_update_offset": 983482029,
+  "telegram_update_offset": 983482033,
   "today": {
-    "date": "2026-12-06",
-    "id": 2485,
+    "date": "2026-12-07",
+    "id": 485,
     "difficulty": "easy",
-    "title": "Find the Pivot Integer",
+    "title": "Max Consecutive Ones",
     "bucket": "easy",
     "offered_ids": [
-      2485
+      485
     ],
-    "message_id": 213,
+    "message_id": 222,
     "button_message_ids": [
-      213,
-      214,
-      217,
-      218
+      222
     ],
     "status": "pending",
-    "reminders_sent": 3,
-    "last_reminder_ts": "2026-12-06T16:03:30.935893+05:30",
+    "reminders_sent": 0,
+    "last_reminder_ts": null,
     "hint_level": 0,
     "solution_confirm_pending": false,
-    "prepared_ts": "2026-12-06T08:02:54.154615+05:30"
+    "prepared_ts": "2026-12-07T08:04:31.404907+05:30"
   }
 }
