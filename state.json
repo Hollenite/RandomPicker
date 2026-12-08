@@ -1,21 +1,23 @@
 {
   "telegram_update_offset": 983482034,
   "today": {
-    "date": "2026-12-07",
-    "id": 485,
+    "date": "2026-12-08",
+    "id": 520,
     "difficulty": "easy",
-    "title": "Max Consecutive Ones",
+    "title": "Detect Capital",
     "bucket": "easy",
     "offered_ids": [
-      485
+      520
     ],
-    "message_id": 222,
-    "button_message_ids": [],
-    "status": "done",
-    "reminders_sent": 1,
-    "last_reminder_ts": "2026-12-07T10:04:33.849443+05:30",
+    "message_id": 228,
+    "button_message_ids": [
+      228
+    ],
+    "status": "pending",
+    "reminders_sent": 0,
+    "last_reminder_ts": null,
     "hint_level": 0,
     "solution_confirm_pending": false,
-    "prepared_ts": "2026-12-07T08:04:31.404907+05:30"
+    "prepared_ts": "2026-12-08T08:02:57.643565+05:30"
   }
 }
