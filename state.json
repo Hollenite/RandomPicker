@@ -1,21 +1,23 @@
 {
   "telegram_update_offset": 983482035,
   "today": {
-    "date": "2026-12-08",
-    "id": 520,
-    "difficulty": "easy",
-    "title": "Detect Capital",
-    "bucket": "easy",
+    "date": "2026-12-09",
+    "id": 4014,
+    "difficulty": "medium",
+    "title": "Minimum Total Price After Applying Discounts",
+    "bucket": "medium",
     "offered_ids": [
-      520
+      4014
     ],
-    "message_id": 228,
-    "button_message_ids": [],
-    "status": "done",
-    "reminders_sent": 1,
-    "last_reminder_ts": "2026-12-08T10:03:13.493442+05:30",
+    "message_id": 234,
+    "button_message_ids": [
+      234
+    ],
+    "status": "pending",
+    "reminders_sent": 0,
+    "last_reminder_ts": null,
     "hint_level": 0,
     "solution_confirm_pending": false,
-    "prepared_ts": "2026-12-08T08:02:57.643565+05:30"
+    "prepared_ts": "2026-12-09T08:04:02.816116+05:30"
   }
 }
