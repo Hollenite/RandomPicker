@@ -124,3 +124,4 @@
 {"ts": "2026-12-08T10:03:13.493442+05:30", "event": "reminder_sent", "id": 520, "difficulty": "easy", "bucket": "easy", "source": "poll", "reminder": 1}
 {"ts": "2026-12-08T11:41:09.609459+05:30", "event": "done", "id": 520, "difficulty": "easy", "bucket": "easy", "source": "telegram_done"}
 {"ts": "2026-12-09T08:04:02.816116+05:30", "event": "picked", "id": 4014, "difficulty": "medium", "bucket": "medium", "source": "poll"}
+{"ts": "2026-12-09T10:04:07.108653+05:30", "event": "reminder_sent", "id": 4014, "difficulty": "medium", "bucket": "medium", "source": "poll", "reminder": 1}
