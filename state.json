@@ -13,11 +13,12 @@
     "button_message_ids": [
       242,
       243,
-      246
+      246,
+      247
     ],
     "status": "pending",
-    "reminders_sent": 2,
-    "last_reminder_ts": "2026-12-10T14:10:33.021579+05:30",
+    "reminders_sent": 3,
+    "last_reminder_ts": "2026-12-10T16:10:41.915366+05:30",
     "hint_level": 0,
     "solution_confirm_pending": false,
     "prepared_ts": "2026-12-10T08:08:27.403044+05:30"
