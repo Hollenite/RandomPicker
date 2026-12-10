@@ -1,26 +1,23 @@
 {
   "telegram_update_offset": 983482035,
   "today": {
-    "date": "2026-12-09",
-    "id": 4014,
-    "difficulty": "medium",
-    "title": "Minimum Total Price After Applying Discounts",
-    "bucket": "medium",
+    "date": "2026-12-10",
+    "id": 3190,
+    "difficulty": "easy",
+    "title": "Find Minimum Operations to Make All Elements Divisible by Three",
+    "bucket": "easy",
     "offered_ids": [
-      4014
+      3190
     ],
-    "message_id": 234,
+    "message_id": 242,
     "button_message_ids": [
-      234,
-      235,
-      238,
-      239
+      242
     ],
     "status": "pending",
-    "reminders_sent": 3,
-    "last_reminder_ts": "2026-12-09T16:08:49.323024+05:30",
+    "reminders_sent": 0,
+    "last_reminder_ts": null,
     "hint_level": 0,
     "solution_confirm_pending": false,
-    "prepared_ts": "2026-12-09T08:04:02.816116+05:30"
+    "prepared_ts": "2026-12-10T08:08:27.403044+05:30"
   }
 }
