@@ -1,26 +1,23 @@
 {
   "telegram_update_offset": 983482037,
   "today": {
-    "date": "2026-12-11",
-    "id": 59,
-    "difficulty": "medium",
-    "title": "Spiral Matrix II",
-    "bucket": "medium",
+    "date": "2026-12-12",
+    "id": 1716,
+    "difficulty": "easy",
+    "title": "Calculate Money in Leetcode Bank",
+    "bucket": "easy",
     "offered_ids": [
-      59
+      1716
     ],
-    "message_id": 250,
+    "message_id": 259,
     "button_message_ids": [
-      250,
-      251,
-      255,
-      256
+      259
     ],
     "status": "pending",
-    "reminders_sent": 3,
-    "last_reminder_ts": "2026-12-11T16:09:18.604647+05:30",
+    "reminders_sent": 0,
+    "last_reminder_ts": null,
     "hint_level": 0,
     "solution_confirm_pending": false,
-    "prepared_ts": "2026-12-11T08:08:32.293899+05:30"
+    "prepared_ts": "2026-12-12T08:07:04.957823+05:30"
   }
 }
