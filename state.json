@@ -1,20 +1,18 @@
 {
-  "telegram_update_offset": 983482037,
+  "telegram_update_offset": 983482038,
   "today": {
     "date": "2026-12-12",
-    "id": 1716,
-    "difficulty": "easy",
-    "title": "Calculate Money in Leetcode Bank",
-    "bucket": "easy",
+    "id": 215,
+    "difficulty": "medium",
+    "title": "Kth Largest Element in an Array",
+    "bucket": "medium",
     "offered_ids": [
-      1716
+      1716,
+      215
     ],
     "message_id": 259,
     "button_message_ids": [
-      259,
-      260,
-      263,
-      264
+      259
     ],
     "status": "pending",
     "reminders_sent": 3,
