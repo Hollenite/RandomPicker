@@ -1,22 +1,23 @@
 {
   "telegram_update_offset": 983482039,
   "today": {
-    "date": "2026-12-12",
-    "id": 215,
-    "difficulty": "medium",
-    "title": "Kth Largest Element in an Array",
-    "bucket": "medium",
+    "date": "2026-12-13",
+    "id": 1446,
+    "difficulty": "easy",
+    "title": "Consecutive Characters",
+    "bucket": "easy",
     "offered_ids": [
-      1716,
-      215
+      1446
     ],
-    "message_id": 259,
-    "button_message_ids": [],
-    "status": "done",
-    "reminders_sent": 3,
-    "last_reminder_ts": "2026-12-12T16:08:26.378982+05:30",
+    "message_id": 269,
+    "button_message_ids": [
+      269
+    ],
+    "status": "pending",
+    "reminders_sent": 0,
+    "last_reminder_ts": null,
     "hint_level": 0,
     "solution_confirm_pending": false,
-    "prepared_ts": "2026-12-12T08:07:04.957823+05:30"
+    "prepared_ts": "2026-12-13T08:08:22.626608+05:30"
   }
 }
