@@ -1,26 +1,23 @@
 {
   "telegram_update_offset": 983482040,
   "today": {
-    "date": "2026-12-14",
-    "id": 2904,
-    "difficulty": "medium",
-    "title": "Shortest and Lexicographically Smallest Beautiful String",
-    "bucket": "medium",
+    "date": "2026-12-15",
+    "id": 485,
+    "difficulty": "easy",
+    "title": "Max Consecutive Ones",
+    "bucket": "easy",
     "offered_ids": [
-      2904
+      485
     ],
-    "message_id": 278,
+    "message_id": 286,
     "button_message_ids": [
-      278,
-      279,
-      282,
-      283
+      286
     ],
     "status": "pending",
-    "reminders_sent": 3,
-    "last_reminder_ts": "2026-12-14T16:10:39.169548+05:30",
+    "reminders_sent": 0,
+    "last_reminder_ts": null,
     "hint_level": 0,
     "solution_confirm_pending": false,
-    "prepared_ts": "2026-12-14T08:08:34.380309+05:30"
+    "prepared_ts": "2026-12-15T08:08:13.374812+05:30"
   }
 }
