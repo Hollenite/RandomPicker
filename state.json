@@ -1,26 +1,23 @@
 {
   "telegram_update_offset": 983482040,
   "today": {
-    "date": "2026-12-15",
-    "id": 485,
+    "date": "2026-12-16",
+    "id": 905,
     "difficulty": "easy",
-    "title": "Max Consecutive Ones",
+    "title": "Sort Array By Parity",
     "bucket": "easy",
     "offered_ids": [
-      485
+      905
     ],
-    "message_id": 286,
+    "message_id": 294,
     "button_message_ids": [
-      286,
-      287,
-      290,
-      291
+      294
     ],
     "status": "pending",
-    "reminders_sent": 3,
-    "last_reminder_ts": "2026-12-15T16:10:23.779802+05:30",
+    "reminders_sent": 0,
+    "last_reminder_ts": null,
     "hint_level": 0,
     "solution_confirm_pending": false,
-    "prepared_ts": "2026-12-15T08:08:13.374812+05:30"
+    "prepared_ts": "2026-12-16T08:01:44.890196+05:30"
   }
 }
