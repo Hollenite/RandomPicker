@@ -1,21 +1,23 @@
 {
   "telegram_update_offset": 983482042,
   "today": {
-    "date": "2026-12-16",
-    "id": 905,
-    "difficulty": "easy",
-    "title": "Sort Array By Parity",
-    "bucket": "easy",
+    "date": "2026-12-17",
+    "id": 4001,
+    "difficulty": "medium",
+    "title": "Aggregate Two Time Series",
+    "bucket": "medium",
     "offered_ids": [
-      905
+      4001
     ],
-    "message_id": 294,
-    "button_message_ids": [],
-    "status": "done",
-    "reminders_sent": 1,
-    "last_reminder_ts": "2026-12-16T10:02:09.448270+05:30",
+    "message_id": 300,
+    "button_message_ids": [
+      300
+    ],
+    "status": "pending",
+    "reminders_sent": 0,
+    "last_reminder_ts": null,
     "hint_level": 0,
     "solution_confirm_pending": false,
-    "prepared_ts": "2026-12-16T08:01:44.890196+05:30"
+    "prepared_ts": "2026-12-17T08:01:21.042704+05:30"
   }
 }
