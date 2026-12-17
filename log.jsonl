@@ -163,3 +163,4 @@
 {"ts": "2026-12-16T10:02:09.448270+05:30", "event": "reminder_sent", "id": 905, "difficulty": "easy", "bucket": "easy", "source": "poll", "reminder": 1}
 {"ts": "2026-12-16T11:45:21.313605+05:30", "event": "done", "id": 905, "difficulty": "easy", "bucket": "easy", "source": "telegram_done"}
 {"ts": "2026-12-17T08:01:21.042704+05:30", "event": "picked", "id": 4001, "difficulty": "medium", "bucket": "medium", "source": "poll"}
+{"ts": "2026-12-17T10:01:36.997588+05:30", "event": "reminder_sent", "id": 4001, "difficulty": "medium", "bucket": "medium", "source": "poll", "reminder": 1}
