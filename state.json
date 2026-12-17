@@ -1,18 +1,18 @@
 {
-  "telegram_update_offset": 983482042,
+  "telegram_update_offset": 983482043,
   "today": {
     "date": "2026-12-17",
-    "id": 4001,
+    "id": 287,
     "difficulty": "medium",
-    "title": "Aggregate Two Time Series",
+    "title": "Find the Duplicate Number",
     "bucket": "medium",
     "offered_ids": [
-      4001
+      4001,
+      287
     ],
     "message_id": 300,
     "button_message_ids": [
-      300,
-      301
+      300
     ],
     "status": "pending",
     "reminders_sent": 1,
