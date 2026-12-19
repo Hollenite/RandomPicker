@@ -1,26 +1,23 @@
 {
   "telegram_update_offset": 983482044,
   "today": {
-    "date": "2026-12-18",
-    "id": 268,
+    "date": "2026-12-19",
+    "id": 2351,
     "difficulty": "easy",
-    "title": "Missing Number",
+    "title": "First Letter to Appear Twice",
     "bucket": "easy",
     "offered_ids": [
-      268
+      2351
     ],
-    "message_id": 307,
+    "message_id": 315,
     "button_message_ids": [
-      307,
-      308,
-      311,
-      312
+      315
     ],
     "status": "pending",
-    "reminders_sent": 3,
-    "last_reminder_ts": "2026-12-18T16:03:39.999521+05:30",
+    "reminders_sent": 0,
+    "last_reminder_ts": null,
     "hint_level": 0,
     "solution_confirm_pending": false,
-    "prepared_ts": "2026-12-18T08:01:40.486086+05:30"
+    "prepared_ts": "2026-12-19T08:02:01.884352+05:30"
   }
 }
