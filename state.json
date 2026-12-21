@@ -1,5 +1,5 @@
 {
-  "telegram_update_offset": 983482047,
+  "telegram_update_offset": 983482048,
   "today": {
     "date": "2026-12-21",
     "id": 973,
@@ -10,13 +10,8 @@
       973
     ],
     "message_id": 331,
-    "button_message_ids": [
-      331,
-      332,
-      335,
-      336
-    ],
-    "status": "pending",
+    "button_message_ids": [],
+    "status": "done",
     "reminders_sent": 3,
     "last_reminder_ts": "2026-12-21T16:06:14.922707+05:30",
     "hint_level": 0,
