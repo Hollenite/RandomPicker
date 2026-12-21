@@ -182,3 +182,4 @@
 {"ts": "2026-12-21T08:03:06.510154+05:30", "event": "missed", "id": 907, "difficulty": "medium", "bucket": "medium", "source": "poll"}
 {"ts": "2026-12-21T08:03:06.510154+05:30", "event": "picked", "id": 973, "difficulty": "medium", "bucket": "medium", "source": "poll"}
 {"ts": "2026-12-21T10:03:31.199404+05:30", "event": "reminder_sent", "id": 973, "difficulty": "medium", "bucket": "medium", "source": "poll", "reminder": 1}
+{"ts": "2026-12-21T14:05:54.472316+05:30", "event": "reminder_sent", "id": 973, "difficulty": "medium", "bucket": "medium", "source": "poll", "reminder": 2}
