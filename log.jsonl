@@ -179,3 +179,5 @@
 {"ts": "2026-12-20T10:02:15.175109+05:30", "event": "reminder_sent", "id": 907, "difficulty": "medium", "bucket": "medium", "source": "poll", "reminder": 1}
 {"ts": "2026-12-20T14:02:51.680369+05:30", "event": "reminder_sent", "id": 907, "difficulty": "medium", "bucket": "medium", "source": "poll", "reminder": 2}
 {"ts": "2026-12-20T16:03:16.810552+05:30", "event": "reminder_sent", "id": 907, "difficulty": "medium", "bucket": "medium", "source": "poll", "reminder": 3}
+{"ts": "2026-12-21T08:03:06.510154+05:30", "event": "missed", "id": 907, "difficulty": "medium", "bucket": "medium", "source": "poll"}
+{"ts": "2026-12-21T08:03:06.510154+05:30", "event": "picked", "id": 973, "difficulty": "medium", "bucket": "medium", "source": "poll"}

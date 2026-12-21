@@ -1,26 +1,23 @@
 {
   "telegram_update_offset": 983482047,
   "today": {
-    "date": "2026-12-20",
-    "id": 907,
+    "date": "2026-12-21",
+    "id": 973,
     "difficulty": "medium",
-    "title": "Sum of Subarray Minimums",
+    "title": "K Closest Points to Origin",
     "bucket": "medium",
     "offered_ids": [
-      907
+      973
     ],
-    "message_id": 323,
+    "message_id": 331,
     "button_message_ids": [
-      323,
-      324,
-      327,
-      328
+      331
     ],
     "status": "pending",
-    "reminders_sent": 3,
-    "last_reminder_ts": "2026-12-20T16:03:16.810552+05:30",
+    "reminders_sent": 0,
+    "last_reminder_ts": null,
     "hint_level": 0,
     "solution_confirm_pending": false,
-    "prepared_ts": "2026-12-20T08:02:10.729126+05:30"
+    "prepared_ts": "2026-12-21T08:03:06.510154+05:30"
   }
 }
