@@ -1,21 +1,23 @@
 {
   "telegram_update_offset": 983482048,
   "today": {
-    "date": "2026-12-21",
-    "id": 973,
+    "date": "2026-12-22",
+    "id": 187,
     "difficulty": "medium",
-    "title": "K Closest Points to Origin",
+    "title": "Repeated DNA Sequences",
     "bucket": "medium",
     "offered_ids": [
-      973
+      187
     ],
-    "message_id": 331,
-    "button_message_ids": [],
-    "status": "done",
-    "reminders_sent": 3,
-    "last_reminder_ts": "2026-12-21T16:06:14.922707+05:30",
+    "message_id": 340,
+    "button_message_ids": [
+      340
+    ],
+    "status": "pending",
+    "reminders_sent": 0,
+    "last_reminder_ts": null,
     "hint_level": 0,
     "solution_confirm_pending": false,
-    "prepared_ts": "2026-12-21T08:03:06.510154+05:30"
+    "prepared_ts": "2026-12-22T08:03:00.541820+05:30"
   }
 }
