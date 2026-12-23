@@ -1,20 +1,18 @@
 {
-  "telegram_update_offset": 983482048,
+  "telegram_update_offset": 983482049,
   "today": {
     "date": "2026-12-23",
-    "id": 1115,
-    "difficulty": "medium",
-    "title": "Print FooBar Alternately",
-    "bucket": "medium",
+    "id": 1779,
+    "difficulty": "easy",
+    "title": "Find Nearest Point That Has the Same X or Y Coordinate",
+    "bucket": "easy",
     "offered_ids": [
-      1115
+      1115,
+      1779
     ],
     "message_id": 348,
     "button_message_ids": [
-      348,
-      349,
-      352,
-      353
+      348
     ],
     "status": "pending",
     "reminders_sent": 3,
