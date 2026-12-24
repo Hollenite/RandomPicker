@@ -197,3 +197,4 @@
 {"ts": "2026-12-23T16:39:26.191332+05:30", "event": "rerolled", "id": 1779, "difficulty": "easy", "bucket": "easy", "source": "telegram_reroll"}
 {"ts": "2026-12-23T17:37:39.991214+05:30", "event": "done", "id": 1779, "difficulty": "easy", "bucket": "easy", "source": "telegram_done"}
 {"ts": "2026-12-24T08:02:09.860548+05:30", "event": "picked", "id": 100, "difficulty": "easy", "bucket": "easy", "source": "poll"}
+{"ts": "2026-12-24T10:02:11.321886+05:30", "event": "reminder_sent", "id": 100, "difficulty": "easy", "bucket": "easy", "source": "poll", "reminder": 1}
