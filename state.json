@@ -1,22 +1,23 @@
 {
   "telegram_update_offset": 983482050,
   "today": {
-    "date": "2026-12-23",
-    "id": 1779,
+    "date": "2026-12-24",
+    "id": 100,
     "difficulty": "easy",
-    "title": "Find Nearest Point That Has the Same X or Y Coordinate",
+    "title": "Same Tree",
     "bucket": "easy",
     "offered_ids": [
-      1115,
-      1779
+      100
     ],
-    "message_id": 348,
-    "button_message_ids": [],
-    "status": "done",
-    "reminders_sent": 3,
-    "last_reminder_ts": "2026-12-23T16:04:09.636284+05:30",
+    "message_id": 358,
+    "button_message_ids": [
+      358
+    ],
+    "status": "pending",
+    "reminders_sent": 0,
+    "last_reminder_ts": null,
     "hint_level": 0,
     "solution_confirm_pending": false,
-    "prepared_ts": "2026-12-23T08:01:45.656361+05:30"
+    "prepared_ts": "2026-12-24T08:02:09.860548+05:30"
   }
 }
